@@ -1,0 +1,1 @@
+# OpenTDB Visualizer\n\nA React + Recharts app for visualizing trivia data.\n\nRun locally:\n```bash\nnpm install\nnpm run dev\n```\nDeploy to GitHub Pages:\n```bash\nnpm run deploy\n```\n
